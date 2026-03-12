@@ -1,0 +1,270 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+img, video{
+    max-width:100%;
+}
+
+.caja{
+    animation: aparecer 1s ease;
+}
+
+/* móvil */
+
+
+@keyframes aparecer{
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.titulo{
+    position: absolute;
+    top: 40px;
+    font-size: 40px;
+    color: rgb(51, 1, 64);
+    font-family: cursive;
+    animation: brillo 2s infinite alternate;
+}
+
+@keyframes brillo{
+    from{
+        text-shadow: 0 0 10px rgb(3, 192, 255);
+    }
+    to{
+        text-shadow: 0 0 25px rgb(213, 204, 204);
+    }
+}
+
+
+body{
+    background: linear-gradient(270deg, #630835, #280051, #100158);
+    animation: fondito 3s ease-in-out infinite alternate;
+    background-size: 600% 600%;                                             /* Para que abarque toda la pantalla*/
+    min-height: 100vh;
+   justify-content: center;
+   display: flex;
+
+}
+
+@keyframes fondito{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+.caja1{
+    background-color: rgba(251, 248, 248, 0.199);
+    width: 1400px;
+    height: 650px;
+    margin: auto;
+    border-radius: 20px;
+    box-shadow: 20px 30px 50px rgb(0, 0, 0);
+
+    display: grid;
+    grid-template-columns: repeat(2, 400px);
+    grid-template-rows: repeat(2, 200px);
+    justify-content: center;
+    align-content: center;
+    gap: 60px;                                                /* separación entre cajas */
+}
+
+.caja2{
+   background: linear-gradient(270deg, #01011b, #046a66, #000000);
+    width: 300px;
+    height: 200px;
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 20px 30px 50px rgba(64, 197, 197, 0.301);
+    animation: caja_fondo2 6s ease-in-out infinite alternate;
+    
+    background-size: 600% 600%;
+}
+
+@keyframes caja_fondo2{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+.caja3{
+    background: linear-gradient(270deg, #070707, #7b7104, #000a1d);
+    width: 300px;
+    height: 200px;
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 20px 30px 50px rgba(64, 197, 197, 0.301);
+    animation: caja_fondo3 6s ease-in-out infinite alternate;
+    
+    background-size: 600% 600%;
+}
+
+@keyframes caja_fondo3{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+.caja4{
+    background: linear-gradient(270deg, #000000, #7a0341, #010621);
+    width: 300px;
+    height: 200px;
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 20px 30px 50px rgba(64, 197, 197, 0.301);
+    animation: caja_fondo4 6s ease-in-out infinite alternate;
+    
+    background-size: 600% 600%;
+}
+
+@keyframes caja_fondo4{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+.caja5{
+    background: linear-gradient(270deg, #01011b, #3e014b, #000000);
+    width: 300px;
+    height: 200px;
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 20px 30px 50px rgba(64, 197, 197, 0.301);
+   animation: caja_fondo5 6s ease-in-out infinite alternate;
+   
+    background-size: 600% 600%;
+}
+
+@keyframes caja_fondo5{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+.caja2, .caja3, .caja4, .caja5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-family: cursive;
+    color: white;
+
+}
+
+.button{
+    position: absolute;
+    bottom: 60px;
+    gap: 20px;
+    box-shadow: 10px 10px 70px rgb(238, 0, 255);
+}
+
+.button button{
+    width: 150px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    background: linear-gradient(270deg,#020241,#000000,#440b01);
+    color: white;
+    transition: 0.3s;
+    
+}
+
+.button button:hover{
+    transform: scale(1.1);
+}
+
+/*  ------------------------------------------------------------------------------------------------- */
+/* ===== RESPONSIVE PARA MOVIL ===== */
+
+@media (max-width:768px){
+
+    body{
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 20px;
+    }
+
+    .titulo{
+        position: static;
+        width: 100%;
+        text-align: center;
+        font-size: 26px;
+        margin-bottom: 25px;
+    }
+
+    .caja1{
+        width: 95%;
+        max-width: 500px;
+        padding: 25px;
+        height: auto;
+
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .caja2, .caja3, .caja4, .caja5{
+        width: 95%;
+        height: 150px;
+        font-size: 18px;
+    }
+
+.button{
+    margin-top: 40px;
+    margin-bottom: 10px;
+    position: relative;
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;        
+}
+
+}
+
+.caja{
+    transition: transform 0.25s ease;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* efecto cuando se toca */
+.caja.touch{
+    transform: scale(0.95);
+}
